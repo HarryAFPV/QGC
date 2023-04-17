@@ -1,4 +1,5 @@
 .idea/
+.ccls-cache/
 .vscode/
 cmake-build-*/
 out/
