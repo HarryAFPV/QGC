@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/res">
+        <file alias="QGCLogoFull">res/images/HeliguyLogo.png</file>
+    </qresource>
+    <qresource prefix="/qml">
+        <file alias="QGroundControl/Controls/SubMenuButton.qml">res/qml/SubMenuButton.qml</file>
+    </qresource>
+</RCC>
