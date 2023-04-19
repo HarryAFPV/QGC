@@ -56,9 +56,11 @@ QML_IMPORT_PATH += \
 # Our own, custom sources
 SOURCES += \
     $$PWD/src/CustomPlugin.cc \
+    $$PWD/src/CustomGstVideoReceiver.cc \
 
 HEADERS += \
     $$PWD/src/CustomPlugin.h \
+    $$PWD/src/CustomGstVideoReceiver.h \
 
 INCLUDEPATH += \
     $$PWD/src \

@@ -23,6 +23,7 @@
 #include "AppMessages.h"
 #include "QmlComponentInfo.h"
 #include "QGCPalette.h"
+#include "CustomGstVideoReceiver.h"
 
 #define COLOR_
 
@@ -64,7 +65,17 @@ CustomPlugin::paletteOverride(QString colorName, QGCPalette::PaletteColorInfo_t&
     // so we are setting this to orange rather than purple but due to the existing name in code
     // its what we got. This is only used in one place in any case
     else if (colorName == QStringLiteral("brandingPurple")) {
+
         colorInfo[QGCPalette::Dark][QGCPalette::ColorGroupEnabled]   = QColor("#fc7347");
         colorInfo[QGCPalette::Dark][QGCPalette::ColorGroupDisabled]  = QColor("#fc7347");
     }
 }
+
+VideoReceiver*
+CustomPlugin::createVideoReceiver(QObject* parent)
+{
+    Q_UNUSED(parent)
+    return new CustomGstVideoReceiver(nullptr);
+}
+
+

@@ -39,5 +39,6 @@ public:
     CustomPlugin(QGCApplication* app, QGCToolbox *toolbox);
     ~CustomPlugin();
 
-void paletteOverride(QString colorName, QGCPalette::PaletteColorInfo_t& colorInfo);
+    void paletteOverride(QString colorName, QGCPalette::PaletteColorInfo_t& colorInfo);
+    VideoReceiver* createVideoReceiver(QObject* parent);
 };
