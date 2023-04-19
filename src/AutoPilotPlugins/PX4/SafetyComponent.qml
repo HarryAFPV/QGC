@@ -211,8 +211,8 @@ SetupPage {
                                 Layout.fillWidth:   true
                                 Layout.fillHeight:  true
                                 maximumValue:       QGroundControl.unitsConversion.metersToAppSettingsHorizontalDistanceUnits(15)
-                                minimumValue:       QGroundControl.unitsConversion.metersToAppSettingsHorizontalDistanceUnits(1)
-                                stepSize:           1
+                                minimumValue:       QGroundControl.unitsConversion.metersToAppSettingsHorizontalDistanceUnits(0.01)
+                                stepSize:           0.01
                                 displayValue:       true
                                 updateValueWhileDragging:   false
                                 Layout.alignment:   Qt.AlignVCenter
